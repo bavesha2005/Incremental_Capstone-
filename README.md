@@ -1,4 +1,4 @@
-# BankSphere – Digital Banking Platform (Python & SQL Server)
+# BankSphere – Digital Banking Platform 
 
 A complete, layered, console-based banking application built in Python. This project fulfills the BankSphere case study requirements across Sprints 1 to 4, featuring a robust object-oriented domain model, database persistence via Microsoft SQL Server, custom exception handling, and a comprehensive unit test suite.
 
